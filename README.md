@@ -1,7 +1,7 @@
 # Hi, I'm Hsu Lin Aung 
 
 Computer Science Student at the University of Information Technology (UIT), Yangon
-Interested in AI, and Software Engineering
+Interested in AI, Robotics and Software Engineering
 Building practical projects and continuously learning new technologies
 
 ---
